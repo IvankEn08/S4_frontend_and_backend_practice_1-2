@@ -13,7 +13,7 @@ npx sass --watch style.scss style.css
 Запуск сервера:
 
 ```bash
-node app.js
+npm run start
 ```
 
 Доступные эндпоинты:
