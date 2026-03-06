@@ -1,4 +1,4 @@
-# Практические задания
+# Practices 1-2
 
 ## Practice 1 — SASS
 
