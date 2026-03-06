@@ -1,0 +1,43 @@
+body {
+  font-family: "Montserrat", sans-serif;
+  background-color: #d0f6ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.product-card {
+  width: 320px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+.product-card__image img {
+  width: 100%;
+  display: block;
+}
+.product-card__content {
+  padding: 20px;
+}
+.product-card__title {
+  color: #1b1a1b;
+}
+.product-card__description {
+  color: #1a1b1b;
+}
+.product-card__button {
+  background-color: #da5552;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 10px;
+  transition: background-color 0.5s ease;
+}
+.product-card__button:hover {
+  background-color: rgb(121.1, 28, 25.9);
+}
+
+/*# sourceMappingURL=style.css.map */
